@@ -1,0 +1,1 @@
+#!/usr/bin/env python3\n\n# Starter example: simple agent orchestrator\n\ndef main():\n    print("Hello from Agent Orchestration Pattern starter!")\n\nif __name__ == "__main__":\n    main()\n
